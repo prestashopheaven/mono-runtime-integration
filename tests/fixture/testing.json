@@ -7,6 +7,6 @@
         "behat": false
     },
     "db_image": "mysql:8.0",
-    "base_port": 53000,
+    "base_port": 55000,
     "multistore": true
 }
