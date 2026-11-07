@@ -1,0 +1,19 @@
+# Services of the fixture for every container (back office, front office, console).
+services:
+  _defaults:
+    public: true
+
+  prestashopheaven.heavenmonointegration.command_bus:
+    class: PrestaShopHeaven\Runtime\Cqrs\ModuleCommandBus
+    public: true
+    arguments:
+      $handlers: !tagged_locator { tag: 'prestashopheaven.heavenmonointegration.handler', index_by: 'command' }
+      $handlerTag: 'prestashopheaven.heavenmonointegration.handler'
+
+  PrestaShopHeaven\MonoIntegration\Fixture\Application\Fixture\Query\GetCronToken\GetCronTokenHandler:
+    tags:
+      - { name: 'prestashopheaven.heavenmonointegration.handler', command: 'PrestaShopHeaven\MonoIntegration\Fixture\Application\Fixture\Query\GetCronToken\GetCronTokenQuery' }
+
+  PrestaShopHeaven\MonoIntegration\Fixture\Application\Fixture\Command\RecordCronRun\RecordCronRunHandler:
+    tags:
+      - { name: 'prestashopheaven.heavenmonointegration.handler', command: 'PrestaShopHeaven\MonoIntegration\Fixture\Application\Fixture\Command\RecordCronRun\RecordCronRunCommand' }

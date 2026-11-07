@@ -1,0 +1,7 @@
+{
+    "module_name": "heavenmonointegration",
+    "display_name": "Integration packages fixture",
+    "version": "1.0.0",
+    "distribution": "addons",
+    "fixture": "Test module of mono-runtime-integration (docs/packages): runs the integration tests of the integration packages in real shops. Never released."
+}
