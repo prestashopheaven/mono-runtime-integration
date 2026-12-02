@@ -1,0 +1,46 @@
+{
+    "name": "prestashopheaven/runtime-page-cache",
+    "description": "Asks page-cache modules (JPresta Page Cache, LiteSpeed Cache) through their hooks to forget the pages a module changed: products, categories, CMS pages or every page.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "George van Engers",
+            "email": "vanengers@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "PrestaShopHeaven\\Runtime\\PageCache\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PrestaShopHeaven\\Runtime\\PageCache\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        },
+        "prestashopheaven": {
+            "kind": "runtime",
+            "use-when": "A module's change shows on cached front-office pages (a block on product or category pages, a footer, a CMS page) and those pages must be refreshed in JPresta Page Cache or LiteSpeed Cache after the change (CMP-20).",
+            "keywords": [
+                "page-cache",
+                "cache",
+                "purge",
+                "jpresta",
+                "litespeed",
+                "front-office",
+                "product-page",
+                "category-page",
+                "cms",
+                "cmp-20"
+            ]
+        }
+    }
+}
