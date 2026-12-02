@@ -14,7 +14,25 @@ composer require prestashopheaven/runtime-cron
 
 ## Usage
 
-<!-- Examples of the public API. -->
+Keep two runs of the same job apart (a cron URL called twice, the cron URL and the console at once):
+
+```php
+use PrestaShopHeaven\Runtime\Cron\CronLock;
+
+$lock = new CronLock('heavenexample', 'process');
+if (!$lock->acquire()) {
+    return; // another run is busy
+}
+try {
+    // ... the job
+} finally {
+    $lock->release();
+}
+```
+
+The lock is a named database lock (GET_LOCK): the database frees it when a process dies, so it never stays stale.
+Compare a token with `CronToken::matches($expected, Tools::getValue('cron_token'))`; an empty expected token never
+matches.
 
 ---
 

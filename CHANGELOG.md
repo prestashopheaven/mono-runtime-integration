@@ -2,6 +2,12 @@
 
 All packages of this monorepo share one version. Per package details: its own `CHANGELOG.md`.
 
+## 1.2.0
+
+- New package `runtime-anthropic` 1.2.0: `ClaudeClient` for the Claude Messages API over curl (structured outputs,
+  effort, refusal fallback, error classes with retry-after, masked keys); first user heavenblogtranscreator.
+- `runtime-cron` 1.2.0: `CronLock`, a named database lock that keeps two runs of a job apart.
+
 ## 1.1.0
 
 - New package `runtime-page-cache` 1.1.0: `PageCachePurger` asks JPresta Page Cache and LiteSpeed Cache to forget

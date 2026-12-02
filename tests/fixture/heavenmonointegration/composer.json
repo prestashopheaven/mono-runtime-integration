@@ -10,8 +10,9 @@
             "options": {
                 "symlink": false,
                 "versions": {
-                    "prestashopheaven/runtime-cron": "1.1.0",
-                    "prestashopheaven/runtime-page-cache": "1.1.0"
+                    "prestashopheaven/runtime-anthropic": "1.2.0",
+                    "prestashopheaven/runtime-cron": "1.2.0",
+                    "prestashopheaven/runtime-page-cache": "1.2.0"
                 }
             }
         }
@@ -19,7 +20,7 @@
     "require": {
         "php": ">=8.1",
         "prestashopheaven/runtime-cqrs": "^1.0",
-        "prestashopheaven/runtime-cron": "1.1.0",
+        "prestashopheaven/runtime-cron": "1.2.0",
         "prestashopheaven/runtime-kit": "^1.0"
     },
     "require-dev": {

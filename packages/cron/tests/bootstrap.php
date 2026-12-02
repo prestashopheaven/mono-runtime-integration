@@ -20,3 +20,11 @@
 if (!defined('_PS_VERSION_')) {
     define('_PS_VERSION_', '0.0.0-unit');
 }
+
+// CronLock hashes the database name and table prefix when no key is passed.
+if (!defined('_DB_NAME_')) {
+    define('_DB_NAME_', 'unit_db');
+}
+if (!defined('_DB_PREFIX_')) {
+    define('_DB_PREFIX_', 'ps_');
+}
