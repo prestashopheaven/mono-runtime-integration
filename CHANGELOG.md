@@ -2,6 +2,10 @@
 
 All packages of this monorepo share one version. Per package details: its own `CHANGELOG.md`.
 
+## 1.2.1
+
+- `runtime-anthropic` 1.2.1: `CurlTransport` checks for the curl extension first (PrestaShop validator rule).
+
 ## 1.2.0
 
 - New package `runtime-anthropic` 1.2.0: `ClaudeClient` for the Claude Messages API over curl (structured outputs,

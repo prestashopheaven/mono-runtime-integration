@@ -1,7 +1,7 @@
 {
     "name": "prestashopheaven/mono-runtime-integration",
     "description": "Integration building blocks of PrestaHaven modules: secure cron URLs per shop, and later console commands and webservice resources.",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "type": "project",
     "license": "MIT",
     "repositories": [
@@ -11,9 +11,9 @@
             "options": {
                 "symlink": true,
                 "versions": {
-                    "prestashopheaven/runtime-anthropic": "1.2.0",
-                    "prestashopheaven/runtime-cron": "1.2.0",
-                    "prestashopheaven/runtime-page-cache": "1.2.0"
+                    "prestashopheaven/runtime-anthropic": "1.2.1",
+                    "prestashopheaven/runtime-cron": "1.2.1",
+                    "prestashopheaven/runtime-page-cache": "1.2.1"
                 }
             }
         }
