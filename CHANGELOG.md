@@ -2,6 +2,12 @@
 
 All packages of this monorepo share one version. Per package details: its own `CHANGELOG.md`.
 
+## 1.3.0
+
+- `runtime-cron` 1.3.0: `AfterResponse` runs a module's work after the response is sent (one shutdown function,
+  fastcgi_finish_request()/litespeed_finish_request() once, tasks in order by key, failures logged); replaces the
+  copies in four modules; first user heavennewsletterbridge.
+
 ## 1.2.1
 
 - `runtime-anthropic` 1.2.1: `CurlTransport` checks for the curl extension first (PrestaShop validator rule).

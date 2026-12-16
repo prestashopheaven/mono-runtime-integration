@@ -28,3 +28,18 @@ if (!defined('_DB_NAME_')) {
 if (!defined('_DB_PREFIX_')) {
     define('_DB_PREFIX_', 'ps_');
 }
+
+// AfterResponse logs a failed deferred task through PrestaShopLogger by default: a stand-in.
+if (!class_exists('PrestaShopLogger', false)) {
+    // phpcs:ignore PSR1.Classes.ClassDeclaration.MissingNamespace, Squiz.Classes.ClassFileName.NoMatch
+    final class PrestaShopLogger
+    {
+        /**
+         * Accepts the message instead of writing a log row.
+         */
+        public static function addLog(string $message, int $severity = 1): bool
+        {
+            return $message !== '' && $severity > 0;
+        }
+    }
+}
